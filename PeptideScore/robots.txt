@@ -1,0 +1,16 @@
+# robots.txt — PeptideScore
+# Last update: 2025-10-20
+
+Host: https://peptidescore.com
+User-agent: *
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /private/
+Allow: /
+
+# Sitemap
+Sitemap: https://peptidescore.com/sitemap.xml
+Sitemap: https://cms.peptidescore.com/sitemap.xml
+
+# Privacy Policy
+# Policy: https://peptidescore.com/privacy-policy

@@ -1,0 +1,294 @@
+[
+  {
+    "vendorName": "Polaris Peptides",
+    "logo": "https://www.finnrick.com/vendor-logos/polaris-peptides.png",
+    "totalProductsTested": 5,
+    "totalSamplesTested": 32,
+    "lastTestDate": "2025-07-17",
+    "products": [
+      {
+        "name": "Tirzepatide",
+        "rating": "A",
+        "ratingText": "GREAT",
+        "testCount": 7,
+        "avgScore": 7.8,
+        "minScore": 6.4,
+        "maxScore": 8.9,
+        "oldestTestDate": "2024-01-12",
+        "mostRecentTestDate": "2024-09-25"
+      },
+      {
+        "name": "Retatrutide",
+        "rating": "B",
+        "ratingText": "GOOD",
+        "testCount": 5,
+        "avgScore": 6.3,
+        "minScore": 5.8,
+        "maxScore": 7.2,
+        "oldestTestDate": "2023-09-28",
+        "mostRecentTestDate": "2024-06-01"
+      },
+      {
+        "name": "BPC-157",
+        "rating": "C",
+        "ratingText": "OKAY",
+        "testCount": 6,
+        "avgScore": 5.1,
+        "minScore": 4.2,
+        "maxScore": 6.3,
+        "oldestTestDate": "2024-01-01",
+        "mostRecentTestDate": "2024-08-10"
+      },
+      {
+        "name": "CJC-1295",
+        "rating": "B",
+        "ratingText": "GOOD",
+        "testCount": 7,
+        "avgScore": 6.7,
+        "minScore": 5.9,
+        "maxScore": 7.8,
+        "oldestTestDate": "2023-09-25",
+        "mostRecentTestDate": "2024-07-12"
+      },
+      {
+        "name": "Ipamorelin",
+        "rating": "A",
+        "ratingText": "GREAT",
+        "testCount": 7,
+        "avgScore": 8.3,
+        "minScore": 7.9,
+        "maxScore": 8.8,
+        "oldestTestDate": "2023-09-25",
+        "mostRecentTestDate": "2024-07-12"
+      }
+    ],
+    "summary": {
+      "totalTests": 32,
+      "totalProducts": 5,
+      "avgScore": 6.84,
+      "minScore": 4.2,
+      "maxScore": 8.9,
+      "firstTestDate": "2023-09-25",
+      "lastTestDate": "2025-07-17"
+    }
+  },
+  {
+    "vendorName": "NextechLabs",
+    "logo": "https://www.finnrick.com/vendor-logos/polaris-peptides.png",
+    "totalProductsTested": 5,
+    "totalSamplesTested": 32,
+    "lastTestDate": "2025-07-17",
+    "products": [
+      {
+        "name": "Tirzepatide",
+        "rating": "A",
+        "ratingText": "GREAT",
+        "testCount": 7,
+        "avgScore": 7.8,
+        "minScore": 6.4,
+        "maxScore": 8.9,
+        "oldestTestDate": "2024-01-12",
+        "mostRecentTestDate": "2024-09-25"
+      },
+      {
+        "name": "Retatrutide",
+        "rating": "B",
+        "ratingText": "GOOD",
+        "testCount": 5,
+        "avgScore": 6.3,
+        "minScore": 5.8,
+        "maxScore": 7.2,
+        "oldestTestDate": "2023-09-28",
+        "mostRecentTestDate": "2024-06-01"
+      },
+      {
+        "name": "BPC-157",
+        "rating": "C",
+        "ratingText": "OKAY",
+        "testCount": 6,
+        "avgScore": 5.1,
+        "minScore": 4.2,
+        "maxScore": 6.3,
+        "oldestTestDate": "2024-01-01",
+        "mostRecentTestDate": "2024-08-10"
+      },
+      {
+        "name": "CJC-1295",
+        "rating": "B",
+        "ratingText": "GOOD",
+        "testCount": 7,
+        "avgScore": 6.7,
+        "minScore": 5.9,
+        "maxScore": 7.8,
+        "oldestTestDate": "2023-09-25",
+        "mostRecentTestDate": "2024-07-12"
+      },
+      {
+        "name": "Ipamorelin",
+        "rating": "A",
+        "ratingText": "GREAT",
+        "testCount": 7,
+        "avgScore": 8.3,
+        "minScore": 7.9,
+        "maxScore": 8.8,
+        "oldestTestDate": "2023-09-25",
+        "mostRecentTestDate": "2024-07-12"
+      }
+    ],
+    "summary": {
+      "totalTests": 32,
+      "totalProducts": 5,
+      "avgScore": 6.84,
+      "minScore": 4.2,
+      "maxScore": 8.9,
+      "firstTestDate": "2023-09-25",
+      "lastTestDate": "2025-07-17"
+    }
+  },
+  {
+    "vendorName": "Skye Peptides",
+    "logo": "https://www.finnrick.com/vendor-logos/polaris-peptides.png",
+    "totalProductsTested": 5,
+    "totalSamplesTested": 30,
+    "lastTestDate": "2025-07-17",
+    "products": [
+      {
+        "name": "Tirzepatide",
+        "rating": "B",
+        "ratingText": "GOOD",
+        "testCount": 6,
+        "avgScore": 4.8,
+        "minScore": 4.2,
+        "maxScore": 5.8,
+        "oldestTestDate": "2023-11-03",
+        "mostRecentTestDate": "2024-08-15"
+      },
+      {
+        "name": "Semaglutide",
+        "rating": "B",
+        "ratingText": "GOOD",
+        "testCount": 6,
+        "avgScore": 4.6,
+        "minScore": 4.3,
+        "maxScore": 4.8,
+        "oldestTestDate": "2023-12-20",
+        "mostRecentTestDate": "2024-08-18"
+      },
+      {
+        "name": "Retatrutide",
+        "rating": "B",
+        "ratingText": "GOOD",
+        "testCount": 6,
+        "avgScore": 4.3,
+        "minScore": 4.2,
+        "maxScore": 4.6,
+        "oldestTestDate": "2024-01-12",
+        "mostRecentTestDate": "2024-09-22"
+      },
+      {
+        "name": "BPC-157",
+        "rating": "C",
+        "ratingText": "OKAY",
+        "testCount": 6,
+        "avgScore": 1.3,
+        "minScore": 1.0,
+        "maxScore": 1.6,
+        "oldestTestDate": "2024-01-11",
+        "mostRecentTestDate": "2024-09-09"
+      },
+      {
+        "name": "CJC-1295",
+        "rating": "C",
+        "ratingText": "OKAY",
+        "testCount": 6,
+        "avgScore": 2.3,
+        "minScore": 2.0,
+        "maxScore": 2.6,
+        "oldestTestDate": "2023-10-03",
+        "mostRecentTestDate": "2024-07-25"
+      }
+    ],
+    "summary": {
+      "totalTests": 30,
+      "totalProducts": 5,
+      "avgScore": 3.46,
+      "minScore": 1.0,
+      "maxScore": 5.8,
+      "firstTestDate": "2023-10-03",
+      "lastTestDate": "2025-07-17"
+    }
+  },
+  {
+    "vendorName": "Peptide Sciences",
+    "logo": "https://www.finnrick.com/vendor-logos/polaris-peptides.png",
+    "totalProductsTested": 5,
+    "totalSamplesTested": 32,
+    "lastTestDate": "2025-07-17",
+    "products": [
+      {
+        "name": "Tirzepatide",
+        "rating": "B",
+        "ratingText": "GOOD",
+        "testCount": 6,
+        "avgScore": 6.3,
+        "minScore": 5.8,
+        "maxScore": 7.2,
+        "oldestTestDate": "2024-01-01",
+        "mostRecentTestDate": "2024-08-10"
+      },
+      {
+        "name": "Semaglutide",
+        "rating": "B",
+        "ratingText": "GOOD",
+        "testCount": 6,
+        "avgScore": 4.6,
+        "minScore": 4.3,
+        "maxScore": 4.8,
+        "oldestTestDate": "2024-01-14",
+        "mostRecentTestDate": "2024-09-02"
+      },
+      {
+        "name": "BPC-157",
+        "rating": "B",
+        "ratingText": "GOOD",
+        "testCount": 6,
+        "avgScore": 4.6,
+        "minScore": 4.3,
+        "maxScore": 4.8,
+        "oldestTestDate": "2024-02-01",
+        "mostRecentTestDate": "2024-10-05"
+      },
+      {
+        "name": "CJC-1295",
+        "rating": "B",
+        "ratingText": "GOOD",
+        "testCount": 6,
+        "avgScore": 4.6,
+        "minScore": 4.3,
+        "maxScore": 4.8,
+        "oldestTestDate": "2024-02-01",
+        "mostRecentTestDate": "2024-10-05"
+      },
+      {
+        "name": "Retatrutide",
+        "rating": "B",
+        "ratingText": "GOOD",
+        "testCount": 6,
+        "avgScore": 4.3,
+        "minScore": 4.2,
+        "maxScore": 4.6,
+        "oldestTestDate": "2024-02-15",
+        "mostRecentTestDate": "2024-10-10"
+      }
+    ],
+    "summary": {
+      "totalTests": 32,
+      "totalProducts": 5,
+      "avgScore": 4.88,
+      "minScore": 4.2,
+      "maxScore": 7.2,
+      "firstTestDate": "2024-01-01",
+      "lastTestDate": "2025-07-17"
+    }
+  }
+]

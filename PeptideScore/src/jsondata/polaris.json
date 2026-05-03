@@ -1,0 +1,23 @@
+{
+  "sampleDetails": {
+    "company": "Polaris Peptides",
+    "product": "Semaglutide",
+    "dosage": "10mg",
+    "receivedDate": "18 Apr 2025",
+    "receivedDate2": "POL-R5-1",
+    "sampleCount": 13,
+    "source": "Polaris Peptides"
+  },
+  "testDetails": {
+    "type": "Commercial Lab Test",
+    "testedOn": "6 May 2025",
+    "lab": "Lab C"
+  },
+  "testScore": {
+    "score": 5.0,
+    "outOf": 10,
+    "purity": 4.0,
+    "quantity": 1.0,
+    "identifier": 0.0
+  }
+}

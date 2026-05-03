@@ -1,0 +1,484 @@
+[
+  {
+    "name": "Tirzepatide",
+    "samples": 56,
+    "vendorLine": "See 26 more Tirzepatide vendors",
+    "purityFrom": 1.54,
+    "purityTo": 84.32,
+    "diverge": 74.39,
+    "logo": "🔬",
+    "vendors": [
+      {
+        "id": 1,
+        "vendorName": "Polaris Peptides",
+        "rating": 7.8,
+        "from": "2024-01-12",
+        "to": "2024-09-25"
+      },
+      {
+        "id": 2,
+        "vendorName": "Skye Peptides",
+        "rating": 4.8,
+        "from": "2023-11-03",
+        "to": "2024-08-15"
+      },
+      {
+        "id": 3,
+        "vendorName": "Planet Peptide",
+        "rating": 5.8,
+        "from": "2024-03-10",
+        "to": "2024-10-05"
+      },
+      {
+        "id": 4,
+        "vendorName": "Oasis Peptides",
+        "rating": 3.5,
+        "from": "2023-12-20",
+        "to": "2024-06-30"
+      },
+      {
+        "id": 5,
+        "vendorName": "Peptide Sciences",
+        "rating": 6.3,
+        "from": "2024-01-01",
+        "to": "2024-08-10"
+      },
+      {
+        "id": 6,
+        "vendorName": "Shanghai OuDaXin New Material Technology Center",
+        "rating": 3.3,
+        "from": "2024-04-15",
+        "to": "2024-12-01"
+      },
+      {
+        "id": 7,
+        "vendorName": "Loti Labs",
+        "rating": 8.3,
+        "from": "2023-09-25",
+        "to": "2024-07-12"
+      },
+      {
+        "id": 8,
+        "vendorName": "NextechLabs",
+        "rating": 3.3,
+        "from": "2024-02-01",
+        "to": "2024-11-05"
+      },
+      {
+        "id": 9,
+        "vendorName": "Tydes",
+        "rating": 3.3,
+        "from": "2023-08-17",
+        "to": "2024-05-20"
+      },
+      {
+        "id": 10,
+        "vendorName": "Royal Peptides",
+        "rating": 3.3,
+        "from": "2024-01-05",
+        "to": "2024-10-20"
+      }
+    ]
+  },
+  {
+    "name": "Semaglutide",
+    "samples": 83,
+    "vendorLine": "See 28 more Semaglutide vendors",
+    "purityFrom": 2.48,
+    "purityTo": 92.18,
+    "diverge": 84.37,
+    "logo": "🧪",
+    "vendors": [
+      {
+        "id": 1,
+        "vendorName": "Peptide Crafters",
+        "rating": 4.6,
+        "from": "2023-10-01",
+        "to": "2024-07-25"
+      },
+      {
+        "id": 2,
+        "vendorName": "Astro Peptides",
+        "rating": 4.6,
+        "from": "2024-02-10",
+        "to": "2024-11-30"
+      },
+      {
+        "id": 3,
+        "vendorName": "Skye Peptides",
+        "rating": 4.6,
+        "from": "2023-12-20",
+        "to": "2024-08-18"
+      },
+      {
+        "id": 4,
+        "vendorName": "Peptide Sciences",
+        "rating": 4.6,
+        "from": "2024-01-14",
+        "to": "2024-09-02"
+      },
+      {
+        "id": 5,
+        "vendorName": "Amino Amigos",
+        "rating": 4.6,
+        "from": "2023-11-01",
+        "to": "2024-07-05"
+      },
+      {
+        "id": 6,
+        "vendorName": "Planet Peptide",
+        "rating": 4.6,
+        "from": "2023-09-19",
+        "to": "2024-06-22"
+      },
+      {
+        "id": 7,
+        "vendorName": "Nuscience Peptides",
+        "rating": 4.3,
+        "from": "2024-03-02",
+        "to": "2024-12-12"
+      },
+      {
+        "id": 8,
+        "vendorName": "Royal Peptides",
+        "rating": 4.3,
+        "from": "2023-10-25",
+        "to": "2024-07-19"
+      },
+      {
+        "id": 9,
+        "vendorName": "Peptide Gurus",
+        "rating": 4.3,
+        "from": "2024-01-08",
+        "to": "2024-09-10"
+      },
+      {
+        "id": 10,
+        "vendorName": "Platinum Cryo",
+        "rating": 4.3,
+        "from": "2023-12-15",
+        "to": "2024-08-30"
+      }
+    ]
+  },
+  {
+    "name": "Retatrutide",
+    "samples": 92,
+    "vendorLine": "See 35 more Retatrutide vendors",
+    "purityFrom": 5.38,
+    "purityTo": 29.24,
+    "diverge": 24.84,
+    "vendors": [
+      {
+        "id": 1,
+        "vendorName": "NextechLabs",
+        "rating": 4.6,
+        "from": "2023-11-05",
+        "to": "2024-07-20"
+      },
+      {
+        "id": 2,
+        "vendorName": "Oasis Peptides",
+        "rating": 4.6,
+        "from": "2023-10-10",
+        "to": "2024-06-15"
+      },
+      {
+        "id": 3,
+        "vendorName": "Skye Peptides",
+        "rating": 4.3,
+        "from": "2024-01-12",
+        "to": "2024-09-22"
+      },
+      {
+        "id": 4,
+        "vendorName": "Nuscience Peptides",
+        "rating": 4.3,
+        "from": "2023-09-01",
+        "to": "2024-05-14"
+      },
+      {
+        "id": 5,
+        "vendorName": "Royal Peptides",
+        "rating": 4.3,
+        "from": "2024-02-15",
+        "to": "2024-10-10"
+      },
+      {
+        "id": 6,
+        "vendorName": "Paramount Peptides",
+        "rating": 3.3,
+        "from": "2023-12-03",
+        "to": "2024-07-30"
+      },
+      {
+        "id": 7,
+        "vendorName": "Planet Peptide",
+        "rating": 3.3,
+        "from": "2024-03-08",
+        "to": "2024-11-18"
+      },
+      {
+        "id": 8,
+        "vendorName": "Biolongevity Labs",
+        "rating": 3.3,
+        "from": "2023-08-12",
+        "to": "2024-04-22"
+      },
+      {
+        "id": 9,
+        "vendorName": "Platinum Cryo",
+        "rating": 3.3,
+        "from": "2024-01-20",
+        "to": "2024-09-12"
+      },
+      {
+        "id": 10,
+        "vendorName": "Polaris Peptides",
+        "rating": 2.3,
+        "from": "2023-09-28",
+        "to": "2024-06-01"
+      }
+    ]
+  },
+  {
+    "name": "BPC-157",
+    "samples": 284,
+    "vendorLine": "See 35 more BPC-157 vendors",
+    "purityFrom": 8.37,
+    "purityTo": 58.28,
+    "diverge": 73.63,
+    "vendors": [
+      {
+        "id": 1,
+        "vendorName": "Eternal Peptides",
+        "rating": 4.6,
+        "from": "2023-11-15",
+        "to": "2024-08-20"
+      },
+      {
+        "id": 2,
+        "vendorName": "Peptide Sciences",
+        "rating": 4.6,
+        "from": "2024-02-01",
+        "to": "2024-10-05"
+      },
+      {
+        "id": 3,
+        "vendorName": "Astro Peptides",
+        "rating": 2.3,
+        "from": "2023-10-03",
+        "to": "2024-07-25"
+      },
+      {
+        "id": 4,
+        "vendorName": "Paramount Peptides",
+        "rating": 2.3,
+        "from": "2023-09-05",
+        "to": "2024-06-30"
+      },
+      {
+        "id": 5,
+        "vendorName": "NextechLabs",
+        "rating": 2.3,
+        "from": "2024-01-18",
+        "to": "2024-08-28"
+      },
+      {
+        "id": 6,
+        "vendorName": "Amino Amigos",
+        "rating": 2.3,
+        "from": "2023-12-12",
+        "to": "2024-07-15"
+      },
+      {
+        "id": 7,
+        "vendorName": "Biolongevity Labs",
+        "rating": 2.3,
+        "from": "2023-10-20",
+        "to": "2024-06-05"
+      },
+      {
+        "id": 8,
+        "vendorName": "Peptide Gurus",
+        "rating": 2.3,
+        "from": "2023-08-22",
+        "to": "2024-05-10"
+      },
+      {
+        "id": 9,
+        "vendorName": "Skye Peptides",
+        "rating": 1.3,
+        "from": "2024-01-11",
+        "to": "2024-09-09"
+      },
+      {
+        "id": 10,
+        "vendorName": "Injectify",
+        "rating": 1.3,
+        "from": "2023-11-09",
+        "to": "2024-07-12"
+      }
+    ]
+  },
+  {
+    "name": "CJC-1295",
+    "samples": 184,
+    "vendorLine": "See 29 more CJC-1295 vendors",
+    "purityFrom": 4.38,
+    "purityTo": 64.82,
+    "diverge": 25.48,
+    "vendors": [
+      {
+        "id": 1,
+        "vendorName": "Eternal Peptides",
+        "rating": 4.6,
+        "from": "2023-11-15",
+        "to": "2024-08-20"
+      },
+      {
+        "id": 2,
+        "vendorName": "Peptide Sciences",
+        "rating": 4.6,
+        "from": "2024-02-01",
+        "to": "2024-10-05"
+      },
+      {
+        "id": 3,
+        "vendorName": "Astro Peptides",
+        "rating": 2.3,
+        "from": "2023-10-03",
+        "to": "2024-07-25"
+      },
+      {
+        "id": 4,
+        "vendorName": "Paramount Peptides",
+        "rating": 2.3,
+        "from": "2023-09-05",
+        "to": "2024-06-30"
+      },
+      {
+        "id": 5,
+        "vendorName": "NextechLabs",
+        "rating": 2.3,
+        "from": "2024-01-18",
+        "to": "2024-08-28"
+      },
+      {
+        "id": 6,
+        "vendorName": "Amino Amigos",
+        "rating": 2.3,
+        "from": "2023-12-12",
+        "to": "2024-07-15"
+      },
+      {
+        "id": 7,
+        "vendorName": "Biolongevity Labs",
+        "rating": 2.3,
+        "from": "2023-10-20",
+        "to": "2024-06-05"
+      },
+      {
+        "id": 8,
+        "vendorName": "Peptide Gurus",
+        "rating": 2.3,
+        "from": "2023-08-22",
+        "to": "2024-05-10"
+      },
+      {
+        "id": 9,
+        "vendorName": "Skye Peptides",
+        "rating": 1.3,
+        "from": "2024-01-11",
+        "to": "2024-09-09"
+      },
+      {
+        "id": 10,
+        "vendorName": "Injectify",
+        "rating": 1.3,
+        "from": "2023-11-09",
+        "to": "2024-07-12"
+      }
+    ]
+  },
+  {
+    "name": "Ipamorelin",
+    "samples": 29,
+    "vendorLine": "See 28 more Ipamorelin vendors",
+    "purityFrom": 24.37,
+    "purityTo": 47.38,
+    "diverge": 94.38,
+    "vendors": [
+      {
+        "id": 1,
+        "vendorName": "NextechLabs",
+        "rating": 4.6,
+        "from": "2023-11-05",
+        "to": "2024-07-20"
+      },
+      {
+        "id": 2,
+        "vendorName": "Oasis Peptides",
+        "rating": 4.6,
+        "from": "2023-10-10",
+        "to": "2024-06-15"
+      },
+      {
+        "id": 3,
+        "vendorName": "Skye Peptides",
+        "rating": 4.3,
+        "from": "2024-01-12",
+        "to": "2024-09-22"
+      },
+      {
+        "id": 4,
+        "vendorName": "Nuscience Peptides",
+        "rating": 4.3,
+        "from": "2023-09-01",
+        "to": "2024-05-14"
+      },
+      {
+        "id": 5,
+        "vendorName": "Royal Peptides",
+        "rating": 4.3,
+        "from": "2024-02-15",
+        "to": "2024-10-10"
+      },
+      {
+        "id": 6,
+        "vendorName": "Paramount Peptides",
+        "rating": 3.3,
+        "from": "2023-12-03",
+        "to": "2024-07-30"
+      },
+      {
+        "id": 7,
+        "vendorName": "Planet Peptide",
+        "rating": 3.3,
+        "from": "2024-03-08",
+        "to": "2024-11-18"
+      },
+      {
+        "id": 8,
+        "vendorName": "Biolongevity Labs",
+        "rating": 3.3,
+        "from": "2023-08-12",
+        "to": "2024-04-22"
+      },
+      {
+        "id": 9,
+        "vendorName": "Platinum Cryo",
+        "rating": 3.3,
+        "from": "2024-01-20",
+        "to": "2024-09-12"
+      },
+      {
+        "id": 10,
+        "vendorName": "Polaris Peptides",
+        "rating": 2.3,
+        "from": "2023-09-28",
+        "to": "2024-06-01"
+      }
+    ]
+  }
+]
